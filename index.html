@@ -1,297 +1,295 @@
-<!doctype html>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>Michelle Chaewon Bak</title>
-  <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
-  <link href="css/frame.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href="css/controls.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href="css/custom.css" media="screen" rel="stylesheet" type="text/css" />
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700" rel="stylesheet">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="js/menu.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Michelle Chaewon Bak</title>
+<meta name="description" content="Michelle Chaewon Bak, Assistant Professor at SUNY Korea. Research on human-centered AI.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151d);--ink:light-dark(#15191f,#e9edf3);--soft:light-dark(#505a67,#a5b0bf);--link:light-dark(#174ea6,#9cc4ff);--line:light-dark(#d9dee5,#2d3744)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scrollbar-gutter:stable}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding-inline:max(5vw,20px)}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08}
+h2{font-size:28px;margin-bottom:28px}
+h3{font-size:20px;margin-bottom:12px}
+p{margin:0 0 1em;max-width:68ch}
 
-  <style>
-    .menu-index {
-      color: rgb(255, 255, 255) !important;
-      opacity: 1 !important;
-      font-weight: 700 !important;
-    }
+/* Tabs */
+nav .wrap{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:8px}
+nav a{padding:10px 0;color:var(--soft);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink);border-color:var(--link)}
 
-    .content-table {
-      max-width: 980px;
-      margin: 0 auto;
-    }
+/* Home */
+.hero{background:#d3dcdf}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px}
+.hero .who{align-self:end;width:fit-content;max-width:100%;padding-block:40px 36px}
+.hero .name{background:#fff;color:#15191f;padding:22px 26px}
+.hero h1{white-space:nowrap;font-size:clamp(32px,3.7vw,42px);line-height:1.1;letter-spacing:-.01em}
+.hero h1 span{display:block;font:500 18px/1.4 "Noto Sans KR",sans-serif;letter-spacing:0;margin-top:4px}
+.hero .info{background:#2a5ca8;color:#fff;padding:20px 26px;font-size:16px}
+.hero .info p{margin:0 0 8px}
+.hero .info p:last-child{margin:0}
+.hero .info a{color:#fff}
+.hero .info .links a{white-space:nowrap;margin-right:14px}
+.hero .info [lang=ko]{font:400 15px/1.6 "Noto Sans KR",sans-serif;word-break:keep-all}
+.hero img{display:block;align-self:end;width:360px;height:354px;object-fit:cover;-webkit-mask:linear-gradient(90deg,transparent,#000 14% 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14% 86%,transparent)}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero img{order:-1;width:240px;height:236px;margin:0 auto}
+ .hero .who{width:100%;padding-block:0 28px}
+ .hero .name,.hero .info{padding-inline:20px}
+ .hero h1{font-size:clamp(20px,6.6vw,38px)}
+}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:56px}
+main section{padding-block:48px 72px}
+main section#tab-home{padding-top:0}
+#tab-home .two{padding-top:48px}
 
-    .profile-row {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      column-gap: 32px;
-      align-items: stretch;
-      margin-bottom: 34px;
-    }
+/* Highlight: wrap words in <mark>...</mark> */
+mark{background:light-dark(#fff3b0,#5c4f17);color:inherit;padding:1px 3px;margin:0 -3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
-    .profile-image {
-      width: 180px;
-      height: 100%;
-      min-height: 190px;
-      overflow: hidden;
-    }
+/* News */
+.news .month{margin-bottom:16px}
+.news b{font-size:15px}
+.news mark{background:light-dark(#fddbe6,#5e2f41)}
+.news p{margin:4px 0 6px;font-size:15.5px;line-height:1.45;color:var(--soft)}
+.news .month:last-child,.news .month:last-child p{margin-bottom:0}
 
-    .profile-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+/* Research */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;margin-bottom:24px}
+.head h2{margin:0}
+.area{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:20px 40px;padding-block:28px;border-top:1px solid var(--line)}
+.area svg{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:14px}
+.area h3{font-size:18px;margin-bottom:6px}
+.area p{margin:0;font-size:15px;line-height:1.5}
+.area .rows{margin:0}
+.area .rows li{border:0;padding:0 0 16px}
+.area .rows li:last-child{padding-bottom:0}
+.area .rows b.t{font-size:16px;font-weight:600}
+.area .rows span{font-size:15px;line-height:1.5}
+.area .rows em{font-style:italic}
+.area .rows span b{font-weight:600}
+@media(max-width:760px){.area{grid-template-columns:minmax(0,1fr)}.area svg{max-width:320px}}
 
-    .profile-text {
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-    }
-
-    .profile-text p {
-      margin: 0;
-      line-height: 1.65;
-      font-size: 1.08em;
-    }
-
-    .section-title {
-      margin-top: 15px;
-      margin-bottom: 5px;
-      font-size: 1.55em;
-      font-weight: 700;
-      color: #2d2d2d;
-    }
-
-    .cv-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 6px;
-    }
-
-    .cv-table td {
-      vertical-align: top;
-      padding: 2px 0 10px 0;
-      line-height: 1.5;
-    }
-
-    .cv-date {
-      width: 230px;
-      white-space: nowrap;
-      padding-right: 26px;
-      color: #222;
-    }
-
-    .entry-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .entry {
-      line-height: 1.55;
-      font-size: 1.02em;
-    }
-
-    .entry p {
-      margin: 0;
-    }
-
-    .note {
-      margin-top: 4px;
-      font-size: 0.95em;
-      color: #444;
-    }
-
-    .keywords {
-      margin-top: 18px;
-    }
-
-    .keywords i {
-      font-style: italic;
-    }
-
-    a {
-      word-break: break-word;
-    }
-
-    @media screen and (max-width: 700px) {
-      .profile-row {
-        grid-template-columns: 1fr;
-        row-gap: 20px;
-      }
-
-      .profile-image {
-        width: 180px;
-        min-height: auto;
-      }
-
-      .cv-table,
-      .cv-table tbody,
-      .cv-table tr,
-      .cv-table td {
-        display: block;
-        width: 100%;
-      }
-
-      .cv-date {
-        padding-right: 0;
-        margin-bottom: 2px;
-      }
-    }
-  </style>
+/* Lists */
+.rows{list-style:none;margin:0 0 40px;padding:0}
+.rows li{padding-block:14px;border-top:1px solid var(--line)}
+.rows b.t{display:block;line-height:1.4}
+.rows span{color:var(--soft);display:block;font-size:16px}
+.rows span b{color:var(--ink)}
+.dated li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px}
+.dated b{white-space:nowrap}
+.year{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px}
+.theme{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px 48px;padding-block:32px;border-top:1px solid var(--line)}
+.theme .rows{margin:0}.theme .rows li:first-child{border:0;padding-top:0}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);font-size:15px}
+@media(max-width:640px){
+ .two,.theme,.year{grid-template-columns:minmax(0,1fr)}
+ .two{gap:16px}.year{gap:4px}
+ nav .wrap{gap:0 20px}
+}
+</style>
 </head>
-
 <body>
-  <div class="menu-container"></div>
 
-  <div class="content-container">
-    <div class="content">
-      <div class="content-table flex-column">
+<nav aria-label="Main"><div class="wrap">
+  <a href="#home">Home</a>
+  <a href="#research">Research</a>
+  <a href="#teaching">Teaching &amp; Talks</a>
+  <a href="#join">Join</a>
+</div></nav>
 
-        <!-- Profile -->
-        <div class="profile-row">
-          <div class="profile-image">
-            <img src="img/profile_img.jpg" alt="Michelle Chaewon Bak">
+<main>
+
+<!-- ==================== HOME ==================== -->
+<section id="tab-home">
+  <div class="hero"><div class="wrap">
+    <div class="who">
+      <div class="name">
+        <h1>Michelle Chaewon Bak <span lang="ko">박채원</span></h1>
+      </div>
+      <div class="info">
+        <p>Assistant Professor<br><a href="https://www.sunykorea.ac.kr/tas/">Department of Technology, AI, and Society, SUNY Korea</a></p>
+        <p lang="ko">한국뉴욕주립대학교 AI기술경영정책학과 조교수</p>
+        <p class="links"><a href="mailto:chaewon.bak@sunykorea.ac.kr">chaewon.bak@sunykorea.ac.kr</a> <a href="https://scholar.google.com/citations?user=Ixv35-QAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a></p>
+      </div>
+    </div>
+    <img src="photo.jpg?v=3" alt="Portrait of Michelle Chaewon Bak" width="1000" height="983">
+  </div></div>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <p>I study <mark>how people and AI can live and work well together</mark>. Drawing on counseling approaches, I design <mark>conversational agents for health and well-being</mark> that support motivation when people feel uncertain or ambivalent. I also study <mark>how people judge and respond to risk when using AI</mark>.</p>
+        <p>Before joining SUNY Korea, I was a postdoctoral fellow at the Hasso Plattner Institute. I received my Ph.D. in Information Sciences from the University of Illinois Urbana-Champaign and my B.A. in Sociology from UCLA. I also spent a year in Amsterdam working with asylum seekers and healthcare professionals on digital literacy.</p>
+        <p>Outside of work, I enjoy running, kickboxing, long brunches with my family, and walking my two lovely pups! 🐾</p>
+      </div>
+      <div>
+        <h3>News</h3>
+        <!-- To add news, copy one <p> line. For a new month, copy a whole <div class="month"> block. -->
+        <div class="news">
+          <div class="month"><b><mark>Dec 2026</mark></b>
+            <p><a href="#research">"Useful Enough to Risk It?"</a> accepted to ACM CHI 2027.</p>
+            <p><a href="#research">"Have a Brief Chat" with MintBot</a> accepted to IEEE ICHI 2027.</p>
+            <p><a href="https://doi.org/10.1080/0144929X.2026.2773666">"Theory-Guided LLM Dialogue"</a> published in Behaviour &amp; Information Technology.</p>
           </div>
-
-          <div class="profile-text">
-            <p>
-              I study how people interpret health information in digital environments and how AI systems influence health perceptions and behaviors. My research combines behavioral science and human-computer interaction to design and evaluate responsible AI systems that support informed decision-making and sustainable human-AI interaction.
-            </p>
-
-            <p class="keywords">
-              <br>
-              <i>Keywords</i>: Responsible AI, Health Communication, Human–AI Interaction, Health Behavior Change, Conversational Agents, Large Language Models
-            </p>
+          <div class="month"><b><mark>Oct 2026</mark></b>
+            <p>Awarded the IGC SEED R&amp;D grant as PI.</p>
           </div>
-        </div>
-
-        <!-- Appointments -->
-        <h2 class="section-title">Appointments</h2>
-        <table class="cv-table">
-          <tr>
-            <td class="cv-date">Starting Aug 2026</td>
-            <td>
-              Assistant Professor, Department of Technology and Society<br>
-              State University of New York (SUNY), Korea – Stony Brook University
-            </td>
-          </tr>
-          <tr>
-            <td class="cv-date">2025.11 – 2026.05</td>
-            <td>
-              Postdoctoral Researcher, Cyber Threat Intelligence Lab<br>
-              Hasso Plattner Institute (HPI)
-            </td>
-          </tr>
-        </table>
-
-        <!-- Education -->
-        <h2 class="section-title">Education</h2>
-        <table class="cv-table">
-          <tr>
-            <td class="cv-date">2021.09 – 2025.12</td>
-            <td>
-              Ph.D. in Information Sciences, School of Information Sciences<br>
-              University of Illinois Urbana-Champaign (UIUC)
-            </td>
-          </tr>
-          <tr>
-            <td class="cv-date">2016.09 – 2020.03</td>
-            <td>
-              B.A. in Sociology with a minor in Digital Humanities<br>
-              University of California, Los Angeles (UCLA)
-            </td>
-          </tr>
-        </table>
-
-        <!-- Publications -->
-        <h2 class="section-title">Publications</h2>
-        <div class="entry-list">
-
-          <div class="entry">
-            <p><b>Bak</b>, M. C., Wheeler, S., Campbell, J., Sridharan, V., Imam, M., Bhat, S., Chiu, C., & Chin, J. (under review). Have a Brief Chat: Designing Motivational Interviewing Chatbots (MintBot) to Support Healthy Choices Over Time.</p>
-          </div>
-      
-          <div class="entry">
-            <p><b>Bak</b>, M. C., Quan, K., Tomaszewski, T., & Chin, J. (under review). Can Conversational AI Support Ambivalent Users in Changing Their Health Behavior? A Theory-Driven Design of Motivational Dialogue.</p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M. C., Dörr, C., & Chin, J. (under review). Message Characteristics, Health Beliefs, and Vaccine Risk Perception in Social Media HPV Vaccine Communication.</p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M., & Chin, J. (2024). Examining the Social Dynamics on Health Behavior Promotion in Online Peer Discussions about Breast Cancer Screening. <i>Companion Publication of the 2024 Conference on Computer-Supported Cooperative Work and Social Computing (CSCW Companion '24)</i> (pp. 472–477). Association for Computing Machinery. <a href="https://doi.org/10.1145/3678884.3681893">https://doi.org/10.1145/3678884.3681893</a></p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M., & Chin, J. (2024). The Potential and Limitations of Large Language Models in Identification of the States of Motivations for Facilitating Health Behavior Change. <i>Journal of the American Medical Informatics Association</i>, <i>31</i>(9), 2047–2053. <a href="https://doi.org/10.1093/jamia/ocae057">https://doi.org/10.1093/jamia/ocae057</a></p>
-            <p class="note">*A top-tier journal in health informatics; the article was selected for a competitive special focus issue titled “ChatGPT and Large Language Models (LLMs) in Biomedicine and Health.”</p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M., Chin, C. L., & Chin, J. (2024). Use of Health Belief Model-based Deep Learning to Understand Public Health Beliefs in Breast Cancer Screening from Social Media before and during the COVID-19 Pandemic. <i>American Medical Informatics Association (AMIA) Annual Symposium Proceedings</i> (pp. 280–288). AMIA Symposium.</p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M., Chiu, C., & Chin, J. (2023). Mental Health Pandemic during the COVID-19 Outbreak: Social Media as a Window to Public Mental Health. <i>Cyberpsychology, Behavior, and Social Networking</i>, <i>26</i>(5), 346–356. <a href="https://doi.org/10.1089/cyber.2022.0116">https://doi.org/10.1089/cyber.2022.0116</a></p>
-          </div>
-
-          <div class="entry">
-            <p><b>Bak</b>, M., Priniski, J. H., & Chin, J. (2023). Representations of Health and Wellness on Instagram: An Analysis of Posting Behavior of Top-Ranked Health Influencers. In C. Stephanidis, M. Antona, S. Ntoa, & G. Salvendy (Eds.), <i>HCI International 2023 Posters</i> (pp. 10–20). Springer. <a href="https://doi.org/10.1007/978-3-031-36001-5_2">https://doi.org/10.1007/978-3-031-36001-5_2</a></p>
-          </div>
-
-        </div>
-
-        <!-- Presentations -->
-        <br>
-        <h2 class="section-title">Presentations</h2>
-        <div class="entry-list">
-          <div class="entry">
-            <p><b>Bak</b>, M. (2024). <i>Examining the Acceptance and Efficacy of Motivational Interviewing Chatbots (MintBot) on Changes in Health Behavior Intentions</i>. 11th Health Care Engineering Systems Symposium, Peoria, IL.</p>
-          </div>
-          <div class="entry">
-            <p><b>Bak</b>, M. (2023). <i>Use of Health Belief Model-based Deep Learning to Understand Public Health Beliefs in Breast Cancer Screening from Social Media during the COVID-19 Pandemic</i>. AMIA Annual Symposium Proceedings, New Orleans, LA.</p>
-          </div>
-          <div class="entry">
-            <p><b>Bak</b>, M. (2022). <i>Mental Health Pandemic during the COVID-19 Outbreak: Calls for Help on Social Media</i>. 8th International Conference on Computational Social Science (IC2S2), Chicago, IL. – <b>Honorable Mention Poster Award</b></p>
+          <div class="month"><b><mark>Aug 2026</mark></b>
+            <p>Joined SUNY Korea as Assistant Professor.</p>
           </div>
         </div>
-
-        <!-- Teaching -->
-        <br>
-        <h2 class="section-title">Teaching</h2>
-        <div class="entry-list">
-          <div class="entry">
-            <p>IS 226 Introduction to Human-Computer Interaction, Teaching Assistant (Fall 2024)</p>
-          </div>
-          <div class="entry">
-            <p>IS 400 iSchool Colloquium, Teaching Assistant (Summer 2024)</p>
-          </div>
-        </div>
-
-        <!-- Involvement -->
-        <br>
-        <h2 class="section-title">Involvement</h2>
-        <div class="entry-list">
-          <div class="entry">
-            <p>UIUC Deutschklub (2024.09 – 2025.10)</p>
-          </div>
-          <div class="entry">
-            <p>Korean Illinois Women in Soccer (2023.09 – 2025.10)</p>
-          </div>
-          <div class="entry">
-            <p>Carle Hospice Volunteer (2023.07 – 2025.10)</p>
-          </div>
-        </div>
-
       </div>
     </div>
   </div>
+</section>
+
+<!-- ==================== RESEARCH ==================== -->
+<!-- To add a paper, copy one <li>...</li> in the right area and edit it. -->
+<section id="tab-research"><div class="wrap">
+  <div class="head"><h2>Research</h2><a href="https://scholar.google.com/citations?user=Ixv35-QAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" aria-label="See all publications on Google Scholar">See all<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" style="vertical-align:-4px;margin-left:6px" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4 1.5 9.5 12 15l10.5-5.5z"/><path d="M6 12v5c3.5 3 8.500 3 12 0v-5"/></svg></a></div>
+
+  <div class="area">
+    <div>
+<svg viewBox="0 0 320 220" role="img" aria-label="A person tells a chatbot they cannot decide, and the chatbot asks what matters most to them"><rect width="320" height="220" fill="#fff6cf"/>
+<g transform="translate(38 70)" fill="#15305a"><circle cy="-10" r="11"/><path d="M-20 24c0-14 8-21 20-21s20 7 20 21z"/></g><path d="M68 62l14-8v16z" fill="#fff"/><rect x="80" y="26" width="216" height="62" rx="14" fill="#fff"/>
+<g font-size="16" fill="#15305a"><text x="97" y="52">I keep going back and</text><text x="97" y="74">forth on this.</text></g>
+<path d="M252 158l-14-8v16z" fill="#2a5ca8"/><rect x="24" y="126" width="216" height="62" rx="14" fill="#2a5ca8"/>
+<g font-size="16" fill="#fff"><text x="41" y="152">What matters most</text><text x="41" y="174">to you here?</text></g><g transform="translate(281 164) scale(1)"><path d="M0-20v-9" stroke="#2a5ca8" stroke-width="3"/><circle cy="-31" r="4" fill="#2a5ca8"/><rect x="-22" y="-20" width="44" height="36" rx="9" fill="#fff" stroke="#2a5ca8" stroke-width="3"/><circle cx="-8" cy="-4" r="3.6" fill="#2a5ca8"/><circle cx="8" cy="-4" r="3.6" fill="#2a5ca8"/><path d="M-7 6q7 5 14 0" fill="none" stroke="#2a5ca8" stroke-width="2.6" stroke-linecap="round"/></g></svg>
+      <h3>AI that supports people</h3>
+      <p>We draw on counseling approaches to design conversational agents for well-being that support people who feel uncertain or ambivalent.</p>
+    </div>
+    <ul class="rows">
+    <li><b class="t">Supporting Without Resolving: Learning from CBT Counseling to Guide LLM Responses to Interpersonal Uncertainty</b>
+      <span>Principal Investigator</span>
+      <span>IGC SEED R&amp;D (work in progress)</span></li>
+    <li><b class="t">Have a Brief Chat: Designing a Repeatable Motivational Interviewing Interaction Framework for Health Conversational Agents</b>
+      <span><b>Bak, M. C.</b>, Wheeler, S., Campbell, J., Sridharan, V., Imam, M., Bhat, S., Chiu, C., &amp; Chin, J.</span>
+      <span>IEEE ICHI 2027 (accepted)</span></li>
+    <li><b class="t">Design and Evaluation of Theory-Guided LLM Dialogue for Addressing Ambivalence in Health Behavior Change</b>
+      <span><b>Bak, M. C.</b>, Quan, K., Tomaszewski, T., &amp; Chin, J.</span>
+      <span>Behaviour &amp; Information Technology 2026 <a href="https://doi.org/10.1080/0144929X.2026.2773666">DOI</a></span></li>
+    </ul>
+  </div>
+
+  <div class="area">
+    <div>
+<svg viewBox="0 0 320 220" role="img" aria-label="A balance scale weighing an AI agent against a warning sign"><rect width="320" height="220" fill="#fdeaf1"/>
+<path d="M160 44v138" stroke="#15305a" stroke-width="6" stroke-linecap="round"/><path d="M122 186h76" stroke="#15305a" stroke-width="8" stroke-linecap="round"/>
+<path d="M78 56h164" stroke="#15305a" stroke-width="6" stroke-linecap="round"/><circle cx="160" cy="56" r="8" fill="#15305a"/><path d="M78 56L42 126M78 56L114 126" stroke="#15305a" stroke-width="2"/><path d="M34 126h88c-4 16-20 22-44 22s-40-6-44-22z" fill="#2a5ca8"/><path d="M242 56L206 126M242 56L278 126" stroke="#15305a" stroke-width="2"/><path d="M198 126h88c-4 16-20 22-44 22s-40-6-44-22z" fill="#2a5ca8"/>
+<g transform="translate(78 107) scale(0.82)"><path d="M0-20v-9" stroke="#2a5ca8" stroke-width="3"/><circle cy="-31" r="4" fill="#2a5ca8"/><rect x="-22" y="-20" width="44" height="36" rx="9" fill="#fff" stroke="#2a5ca8" stroke-width="3"/><circle cx="-8" cy="-4" r="3.6" fill="#2a5ca8"/><circle cx="8" cy="-4" r="3.6" fill="#2a5ca8"/><path d="M-7 6q7 5 14 0" fill="none" stroke="#2a5ca8" stroke-width="2.6" stroke-linecap="round"/></g>
+<path d="M242 83l23 39h-46z" fill="#fff" stroke="#c2416f" stroke-width="3.5" stroke-linejoin="round"/><path d="M242 96v11" stroke="#c2416f" stroke-width="4" stroke-linecap="round"/><circle cx="242" cy="114" r="2.4" fill="#c2416f"/>
+<g font-size="16" font-weight="600" fill="#15305a" text-anchor="middle"><text x="78" y="173">Useful</text><text x="242" y="173">Risky</text></g></svg>
+      <h3>Safe AI use</h3>
+      <p>We study what AI can and cannot do, and how people and organizations judge and respond to security risks.</p>
+    </div>
+    <ul class="rows">
+    <li><b class="t">Useful Enough to Risk It? Understanding How OpenClaw Users Weigh Risk and Precaution through Protection Motivation Theory</b>
+      <span><b>Bak, M. C.</b>, Hu, H., Rashidi, G., Li, Z., &amp; Doerr, C.</span>
+      <span>ACM CHI 2027 (accepted)</span></li>
+    <li><b class="t">When Assessment Propagates Insecurity: How Inter-Organizational Supply Chain Security Assessment Decouples Awareness from Practice</b>
+      <span>Hu, H., Schall, H., <b>Bak, M. C.</b>, &amp; Doerr, C.</span>
+      <span>ACM CCS 2026 <a href="https://doi.org/10.1145/3830454.3846650">DOI</a></span></li>
+    <li><b class="t">The Potential and Limitations of Large Language Models in Identification of the States of Motivations for Facilitating Health Behavior Change</b>
+      <span><b>Bak, M.</b> &amp; Chin, J.</span>
+      <span>JAMIA 2024 <a href="https://doi.org/10.1093/jamia/ocae057">DOI</a></span></li>
+    </ul>
+  </div>
+
+  <div class="area">
+    <div>
+<svg viewBox="0 0 320 220" role="img" aria-label="Posts from people and a reply from an AI companion, with a magnifying glass showing a heart with a pulse line"><rect width="320" height="220" fill="#e3eefc"/>
+<g transform="translate(28 22)"><rect width="206" height="50" rx="10" fill="#fff"/><g transform="translate(26 26) scale(.72)"><g transform="translate(0 0)" fill="#d9628a"><circle cy="-10" r="11"/><path d="M-20 24c0-14 8-21 20-21s20 7 20 21z"/></g></g><path d="M50 18h132M50 33h84" stroke="#c3cfdd" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(56 85)"><rect width="206" height="50" rx="10" fill="#fff"/><g transform="translate(26 30) scale(0.62)"><path d="M0-20v-9" stroke="#2a5ca8" stroke-width="3"/><circle cy="-31" r="4" fill="#2a5ca8"/><rect x="-22" y="-20" width="44" height="36" rx="9" fill="#fff" stroke="#2a5ca8" stroke-width="3"/><circle cx="-8" cy="-4" r="3.6" fill="#2a5ca8"/><circle cx="8" cy="-4" r="3.6" fill="#2a5ca8"/><path d="M-7 6q7 5 14 0" fill="none" stroke="#2a5ca8" stroke-width="2.6" stroke-linecap="round"/></g><path d="M50 18h132M50 33h84" stroke="#c3cfdd" stroke-width="6" stroke-linecap="round"/></g><g transform="translate(28 148)"><rect width="206" height="50" rx="10" fill="#fff"/><g transform="translate(26 26) scale(.72)"><g transform="translate(0 0)" fill="#c99a12"><circle cy="-10" r="11"/><path d="M-20 24c0-14 8-21 20-21s20 7 20 21z"/></g></g><path d="M50 18h132M50 33h84" stroke="#c3cfdd" stroke-width="6" stroke-linecap="round"/></g>
+<circle cx="222" cy="112" r="48" fill="#fff"/><path d="M222 145c-35-22-41-39-35-54 7-15 27-14 35 2 8-16 28-17 35-2 6 15 0 32-35 54z" fill="#e8799c"/>
+<path d="M190 113h16l7-14 12 27 8-13h21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="222" cy="112" r="48" fill="none" stroke="#15305a" stroke-width="7"/><path d="M257 148l31 33" stroke="#15305a" stroke-width="13" stroke-linecap="round"/></svg>
+      <h3>Health communication</h3>
+      <p>We study how people talk about health on social media and how they engage with AI companion apps.</p>
+    </div>
+    <ul class="rows">
+    <li><b class="t">When Monetization Becomes Too Much: Perceived Acceptability Boundaries and Disengagement in AI Companion Applications</b>
+      <span><b>Bak, M. C.</b>, &amp; Jo, K.</span>
+      <span>Work in progress</span></li>
+    <li><b class="t">Use of Health Belief Model-based Deep Learning to Understand Public Health Beliefs in Breast Cancer Screening from Social Media before and during the COVID-19 Pandemic</b>
+      <span><b>Bak, M.</b>, Chin, C. L., &amp; Chin, J.</span>
+      <span>AMIA Annual Symposium 2023 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10785880/">PMC</a></span></li>
+    <li><b class="t">Mental Health Pandemic during the COVID-19 Outbreak: Social Media as a Window to Public Mental Health</b>
+      <span><b>Bak, M.</b>, Chiu, C., &amp; Chin, J.</span>
+      <span>Cyberpsychology, Behavior, and Social Networking 2023 <a href="https://doi.org/10.1089/cyber.2022.0116">DOI</a></span></li>
+    </ul>
+  </div>
+
+</div></section>
+
+<!-- ==================== TEACHING & TALKS ==================== -->
+<section id="tab-teaching"><div class="wrap">
+  <div class="head"><h2>Teaching &amp; Talks</h2></div>
+  <div class="area">
+    <h3>Teaching</h3>
+    <ul class="rows">
+      <li><b class="t">The Mobile Revolution in Development</b>
+      <span>EST 372, SUNY Korea, Fall 2026</span></li>
+      <li><b class="t">Seminar for MS, TSM Students</b>
+      <span>EST 590, SUNY Korea, Fall 2026</span></li>
+    </ul>
+  </div>
+  <div class="area">
+    <h3>Talks</h3>
+    <ul class="rows">
+      <li><b class="t">Balancing Utility and Security: Understanding Users' Protective Decisions in AI Agent Use</b>
+      <span>KIIE Fall Conference 2026, Busan, Republic of Korea</span></li>
+      <li><b class="t">Examining the Social Dynamics on Health Behavior Promotion in Online Peer Discussions about Breast Cancer Screening</b>
+      <span>ACM CSCW 2024, San José, Costa Rica</span></li>
+      <li><b class="t">Examining the Acceptance and Efficacy of Motivational Interviewing Chatbots (MintBot) on Changes in Health Behavior Intentions</b>
+      <span>Health Care Engineering Systems Symposium 2024, Peoria, IL, USA</span></li>
+      <li><b class="t">Use of Health Belief Model-based Deep Learning to Understand Public Health Beliefs in Breast Cancer Screening from Social Media before and during the COVID-19 Pandemic</b>
+      <span>AMIA Annual Symposium 2023, New Orleans, LA, USA</span></li>
+      <li><b class="t">Mental Health Pandemic during the COVID-19 Outbreak: Calls for Help on Social Media</b>
+      <span>IC2S2 2022, Chicago, IL, USA 🏆 Honorable Mention Poster Award</span></li>
+      <li><b class="t">Representations of Health and Wellness on Instagram: An Analysis of Posting Behavior of Top-Ranked Health Influencers</b>
+      <span>IC2S2 2022, Chicago, IL, USA</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- ==================== JOIN ==================== -->
+<section id="tab-join"><div class="wrap">
+  <h2>Join</h2>
+  <p>I welcome students at any level who want to study how people use and make decisions with AI. If you are interested, please introduce yourself by email at <a href="mailto:chaewon.bak@sunykorea.ac.kr">chaewon.bak@sunykorea.ac.kr</a> and include the items below.</p>
+  <div class="area"><h3>What to send</h3><ul class="rows">
+    <li><b class="t">Your CV</b></li>
+    <li><b class="t">One paper you have read</b>
+      <span>In a few sentences, tell me what you found interesting and why.</span></li>
+    <li><b class="t">One project</b>
+      <span>In a few sentences, describe a project you did in a class or one you are interested in.</span></li>
+  </ul></div>
+</div></section>
+
+</main>
+<footer><div class="wrap">Michelle Chaewon Bak, SUNY Korea</div></footer>
+
+<script>
+{
+  // Shows one tab at a time, based on the #name in the address.
+  const tabs = [...document.querySelectorAll('main section')];
+  const show = () => {
+    const id = location.hash.slice(1).replace("publications", "research"), now = tabs.find(s => s.id === "tab-" + id) || tabs[0];
+    tabs.forEach(s => s.hidden = s !== now);
+    document.querySelectorAll('nav a').forEach(a =>
+      "tab-" + a.hash.slice(1) === now.id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
 </body>
 </html>
